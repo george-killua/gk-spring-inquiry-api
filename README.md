@@ -1,5 +1,7 @@
 # GK Spring Inquiry API
 
+![GK Spring Inquiry API preview](docs/preview.svg)
+
 Small Spring Boot REST API by **GK Coding**.
 
 This project demonstrates a clean backend foundation for project inquiry/contact flows: validation, REST endpoints, health checks, and test coverage.
@@ -21,25 +23,11 @@ POST /api/inquiries
 GET /api/inquiries
 ```
 
-Example request:
+## Tech
 
-```json
-{
-  "name": "George",
-  "email": "info@gkcoding.dev",
-  "phone": "+436642623132",
-  "service": "Android app",
-  "message": "Build a clean app demo"
-}
-```
+`Java` · `Spring Boot` · `Bean Validation` · `MockMvc`
 
-## Run
-
-```bash
-./gradlew bootRun
-```
-
-## Test
+## Verify
 
 ```bash
 ./gradlew test
@@ -47,4 +35,4 @@ Example request:
 
 ## Purpose
 
-This is a portfolio/demo project. It is intentionally small, focused, and easy to extend with persistence, email delivery, authentication, and rate limiting.
+Portfolio/demo project. Intentionally small, focused, and easy to extend with persistence, email delivery, authentication, and rate limiting.
